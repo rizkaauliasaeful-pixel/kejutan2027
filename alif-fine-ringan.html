@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alif Fine</title>
+<meta name="claude:search" content="A cute yellow New Year 2027 surprise page in Indonesian. The visitor enters a passcode, answers a playful question, reads a letter and reaches a closing greeting. Pastel style with floating hearts.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff9d9;--card:#fffdf0;--line:#f5dc7a;--gold:#d9a514;--text:#7a6428;--btn:#ffe98f;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2b2612;--card:#37311a;--line:#8a7426;--gold:#ffd54a;--text:#f6e9b8;--btn:#5c4d14;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#2b2612;--card:#37311a;--line:#8a7426;--gold:#ffd54a;--text:#f6e9b8;--btn:#5c4d14;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{font-family:Fredoka,"Comic Sans MS",sans-serif;background:var(--bg) radial-gradient(var(--line) 2px,transparent 3px) 0 0/46px 46px;color:var(--text);text-align:center;overflow-x:hidden}
+section{display:none;min-height:100%;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px;max-width:420px;margin:auto;position:relative;z-index:1}
+section.on{display:flex}
+h1{color:var(--gold);margin:0;font-size:1.7rem;line-height:1.2}
+p{margin:0;line-height:1.55}
+.card{background:var(--card);border:2px solid var(--line);border-radius:24px;padding:20px;width:100%}
+.big{font-size:5rem;line-height:1}
+button{font:500 1rem Fredoka,sans-serif;color:var(--text);background:var(--card);border:2px solid var(--line);border-radius:30px;padding:11px 22px;cursor:pointer}
+button.main{background:var(--btn)}
+#keys{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+#keys button{border-radius:14px}
+#keys button:last-child{grid-column:2}
+#dots{color:var(--gold);font-size:1.4rem;letter-spacing:6px}
+#letter{max-height:52vh;overflow-y:auto;text-align:left}
+#letter p{margin-bottom:12px}
+figure{margin:0 0 14px;text-align:center;font-size:.85rem}figure img{max-width:100%;max-height:300px;border-radius:14px;border:3px solid var(--line)}
+.f{position:fixed;bottom:-30px;pointer-events:none;animation:up linear forwards}
+.goyang{animation:goyang 1.2s ease-in-out infinite alternate;transform-origin:60px 110px}
+.sayap{animation:sayap .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center top}
+.mata{animation:kedip 3s infinite;transform-origin:60px 56px}
+@keyframes goyang{from{transform:rotate(-8deg)}to{transform:rotate(8deg) translateY(-5px)}}
+@keyframes sayap{from{transform:rotate(-15deg)}to{transform:rotate(15deg)}}
+@keyframes kedip{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@media (prefers-reduced-motion:reduce){svg *{animation:none!important}}
+@keyframes up{to{transform:translateY(-110vh) rotate(30deg)}}
+@media (prefers-reduced-motion:reduce){.f{display:none}}
+</style>
+</head>
+<body>
+<section class="on">
+ <div class="card">
+  <h1>Hallo Alif Fine!!<br>ada kejutan nihh 🤍</h1>
+  <p>coba masukin passwordnya duluu hihiii</p>
+  <div class="big" style="font-size:3rem">🐥</div>
+  <div id="dots" aria-live="polite"></div>
+  <div id="keys"></div>
+  <p id="clue">passwordnya: 123456 🤭</p>
+ </div>
+</section>
+<section>
+ <div class="big">🐣</div>
+ <h1>Alif, udh siap masuk taun baru bareng aku??</h1>
+ <button class="main" data-next>OF COURSEEEE!!</button>
+ <button id="no">hmm pikir-pikir dulu</button>
+</section>
+<section>
+ <div class="big">🛁🐥</div>
+ <h1>YEAYYYY!!</h1>
+ <p>makasii udh mau buka kejutan kecil dari akuu. ada pesan spesial buat kamu 🤍</p>
+ <button class="main" data-next>GASSS BUKA!! ♡</button>
+</section>
+<section>
+ <h1>HAPPY NEW YEAR<br>ALIF FINE!!!</h1>
+ <div class="card" id="letter">
+<p><b>met taun baruu sayangkuu 🤍</b></p>
+<p>haii Aliff! gak nyangka yaa, awalnyaa cuma mabar, eh skrg kamu jadi orang yg paling aku cariin hehe.</p>
+<p>makasii udh mau dengerin cerita random aku, nemenin aku, sama masih betah sama aku 🥹</p>
+<p>maaf yaa kalo aku kadang gak ngertiin kamu. apalagi kitaa LDR, hal kecil aja bisa bikin berantem.</p>
+<p>maaf juga kalo aku seringg nangis 😭 bukan mau bikin kamu pusing kok, aku cuma sayang bgt aja.</p>
+<p>next kalo kita berantem, jgn saling ninggalin yaa. kita peluk ego masing-masing, abis itu manja-manjaan lagi, sama-sama terus pokoknyaa 🫂</p>
+<p>TERUS YAA aku mau ngomel dikit 😤 udh dehh jgn bilang diri kamu jelek mulu. kamu tuh ganteng bgtt, titik. gaboleh bantah!</p>
+<p>makasii juga udh nemenin aku vc/telpon tiap malem, padahal aku kadang marahin kamu teruss 🙈</p>
+<p>oiyaa, semogaa kitaa cepet ketemu yaa. aku pengen bgt liat kamu langsung, bukan dari layar doang 🥺</p>
+<p>semoga semua yg kamu pengen kecapai, sehat terus, rejekinya lancarr. aku sayang kamuu 🤍</p></div>
+ <button class="main" data-next>next surprise 🤍</button>
+</section>
+<section>
+ <div class="big">🥰🐥</div>
+ <h1>CHEERS TO 2027!!</h1>
+ <p>makasii udh jadi cerita paling indah di hidup akuu.</p>
+ <p>more laughter, more hugs, more memories, and more us!!</p>
+ <button class="main" data-next>last one ♡</button>
+</section>
+<section>
+ <h1>Ini kenangan kita 📸</h1>
+<div class="card"><figure><img src="foto1.jpg" alt="awalnya cuma mabar 🐥🐥"><figcaption>awalnya cuma mabar 🐥🐥</figcaption></figure><p>di game ini kitaa pertama ketemu. niatnya cuma mabar, ehh malah keterusan nyariin kamu 🐥</p></div>
+<div class="card"><figure><img src="foto2.jpg" alt="awal kita pindah ke WhatsApp"><figcaption>awal kita pindah ke WhatsApp</figcaption></figure><p>abis itu pindah ke WA deh. "aku penjaga hati orang ini" wkwk, dari situ makin sering ngobrol 💬</p></div>
+<div class="card"><figure><img src="foto3.jpg" alt="lagi makan mie"><figcaption>lagi makan mie pas VC, lucu bgt 🍜</figcaption></figure><p>kamu lagi makan mie pas VC. biasa aja sih, tapi buat aku yg LDR ini gemes bgt 🍜</p></div>
+<div class="card"><figure><img src="foto4.jpg" alt="lagi random"><figcaption>mode random 🤪</figcaption></figure><p>nahh ini dia lagi random bgt, gatau ngapain wkwk. tapi aku sukaa liatnyaa.</p></div>
+<div class="card"><figure><img src="foto5.jpg" alt="si paling ngaku jelek, padahal ganteng bgt"><figcaption>si paling ngaku jelek, padahal ganteng bgt</figcaption></figure><p>nihh yg suka ngaku jelek. liat tuh senyumnyaa, ganteng gitu kok! 😤</p></div>
+<div class="card"><figure><img src="foto6.jpg" alt="riwayat telpon"><figcaption>rutinitas tiap malem 📞</figcaption></figure><p>makasii yaa udh mau vc/telpon sama aku tiap malem, walaupun kadang aku marahin kamu mulu wkwk 🤍</p></div>
+<div class="card"><figure><img src="foto7.jpg" alt="aku, yang sayang kamu"><figcaption>aku, yang sayang kamu</figcaption></figure><p>kalo ini akuu, yg tetep milih kamu walaupun jauh dan suka nangis hehe 🤍</p></div>
+ <button class="main" data-next>selesai ♡</button>
+</section>
+<section>
+ <div class="big">💛</div>
+ <h1>I love you, Alif!</h1>
+ 
+ <p>sampe ketemu di cerita kitaa berikutnyaa ✨</p>
+ <button data-next>ulang dari awal</button>
+</section>
+<script>
+const PASSWORD="123456"; // ganti password di sini
+const ayam='<svg viewBox="0 0 120 120" width="1.6em" height="1.6em" role="img" aria-label="anak ayam"><g class="goyang"><path d="M48 108v9M72 108v9" stroke="#f08c00" stroke-width="5" stroke-linecap="round"/><path d="M60 20q-10-18 2-16q-2 8 6 3q2 8-8 13" fill="#ffc820"/><circle cx="60" cy="64" r="46" fill="#ffdc45"/><ellipse class="sayap" cx="19" cy="72" rx="10" ry="19" fill="#ffc820"/><ellipse class="sayap" cx="101" cy="72" rx="10" ry="19" fill="#ffc820"/><g class="mata" fill="#3b2a10"><circle cx="43" cy="56" r="5"/><circle cx="77" cy="56" r="5"/></g><path d="M49 66h22L60 79z" fill="#f08c00"/><circle cx="33" cy="72" r="7" fill="#ff9d8a" opacity=".6"/><circle cx="87" cy="72" r="7" fill="#ff9d8a" opacity=".6"/></g></svg>';
+document.querySelectorAll(".big").forEach(d=>d.innerHTML=ayam);
+const s=[...document.querySelectorAll("section")];let i=0,code="";
+function go(n){s[i].classList.remove("on");i=n%s.length;s[i].classList.add("on");scrollTo(0,0);for(let k=0;k<14;k++)heart()}
+function dots(){dotsEl.textContent="●".repeat(code.length)+"♡".repeat(PASSWORD.length-code.length)}
+const dotsEl=document.getElementById("dots");
+for(const n of "1234567890"){const b=document.createElement("button");b.textContent=n;b.onclick=()=>{
+ if(code.length>=PASSWORD.length)return;code+=n;dots();
+ if(code.length==PASSWORD.length)setTimeout(()=>{if(code==PASSWORD)go(1);else document.getElementById("clue").textContent="yahh salah, coba lagii 🥺";code="";dots()},300)};
+ document.getElementById("keys").append(b)}
+dots();
+document.querySelectorAll("[data-next]").forEach(b=>b.onclick=()=>go(i+1));
+const rayu=["yakin nihh? 🥺","ayolahhh","jangan gitu dongg 😭","pencet yang atas aja yaa"];let r=0;
+document.getElementById("no").onclick=e=>e.target.textContent=rayu[r++%rayu.length];
+function heart(){const h=document.createElement("span");h.className="f";h.textContent=["💛","♡","✨","🤍"][Math.random()*4|0];h.style.left=Math.random()*95+"%";h.style.animationDuration=4+Math.random()*4+"s";h.onanimationend=()=>h.remove();document.body.append(h)}
+setInterval(heart,600);
+</script>
+</body>
+</html>
